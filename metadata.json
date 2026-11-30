@@ -1,0 +1,10 @@
+{
+  "name": "SafarSaathi",
+  "description": "Voice-first AI travel companion for metro & bus booking, wallet management, and digital demo tickets.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
